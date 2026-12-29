@@ -1,5 +1,6 @@
-# «МИСТЕР ПАРРИ» — 1-Click Google Colab Renderer
+# «МИСТЕР ПАРРИ» — Cloud GPU Renderers (Colab + Kaggle 2×T4)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/potato-nah/mr-parry-colab-render/blob/main/Mr_Parry_Colab_Render.ipynb)
+- **Google Colab (1× GPU):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/potato-nah/mr-parry-colab-render/blob/main/Mr_Parry_Colab_Render.ipynb)
+- **Kaggle (`GPU T4 x2` parallel, ~2× faster!):** Import `Mr_Parry_Kaggle_2xT4.ipynb` from this repo on [kaggle.com/code](https://www.kaggle.com/code), set **Accelerator: GPU T4 x2** and **Internet: On**, and click **Run All**.
 
-Renders the full 828-frame (`34.48 s @ 24 fps`, native `1080×1920`) Cycles GPU short with Blender 4.5.5 LTS, auto-downloads the bundle from the `v1` release, checkpoints every 50 frames to Google Drive, encodes clean master + watermarked preview MP4s, generates both covers, and triggers downloads.
+Both notebooks auto-download the self-contained `v1` render bundle (`7.95 MB`, 19 files), render native `1080×1920 @ 16 spp` Cycles (`828 frames @ 24 fps`, `34.48 s`), encode clean master + watermarked `@lumi_founder` preview MP4s, and generate both covers.
